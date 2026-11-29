@@ -1,0 +1,17 @@
+{
+  "name": "averiesque.com",
+  "version": "0.0.1",
+  "description": "Avery's Website",
+  "homepage": "https://github.com/ItsSunnyMonster/averiesque.com#readme",
+  "bugs": {
+    "url": "https://github.com/ItsSunnyMonster/averiesque.com/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ItsSunnyMonster/averiesque.com.git"
+  },
+  "author": "Avery Lin",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r public/* dist/"
+  }
+}
