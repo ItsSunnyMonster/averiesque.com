@@ -6,8 +6,8 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "astro build && wrangler dev",
-    "adev": "astro dev",
+    "wdev": "astro build && wrangler dev",
+    "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"
@@ -16,6 +16,7 @@
     "astro": "^7.4.13"
   },
   "devDependencies": {
+    "sass": "^1.108.2",
     "wrangler": "^4.169.0"
   }
 }
