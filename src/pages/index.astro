@@ -3,16 +3,26 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 ---
 
 <BaseLayout>
-  <h1>If my interests were a transit system:</h1>
+  <h1>
+    If my interests were a <span>transit system</span>:
+  </h1>
   <p>
     Then it would be an unnavigatable mess of wildly intersecting lines. Oh
     wait, that's what this website is.
   </p>
 </BaseLayout>
 
-<style>
+<style lang="scss">
+  @use "../styles/fonts";
+
   h1 {
     color: var(--text);
+    @include fonts.heading;
+
+    > span {
+      color: var(--accent);
+      font-style: italic;
+    }
   }
 
   p {

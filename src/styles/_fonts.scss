@@ -1,0 +1,10 @@
+@mixin heading {
+  font-family: "Fraunces", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+}
+
+@mixin body {
+  font-family: "Overlock", sans-serif;
+  font-weight: 400;
+}

@@ -13,6 +13,12 @@ const { title } = Astro.props;
     <meta name="viewport" content="width=device-width" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Overlock:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
     <meta name="generator" content={Astro.generator} />
     <title>{title ?? "Avery's website"}</title>
   </head>
@@ -23,6 +29,7 @@ const { title } = Astro.props;
 
 <style lang="scss">
   @use "../styles/theme";
+  @use "../styles/fonts";
 
   html,
   body {
@@ -31,5 +38,7 @@ const { title } = Astro.props;
     height: 100%;
     background-color: var(--bg);
     color: var(--text);
+
+    @include fonts.body;
   }
 </style>

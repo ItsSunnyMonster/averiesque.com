@@ -1,8 +1,9 @@
 :root {
-  color-scheme: dark;
+  color-scheme: light dark;
 
   --hue: 350;
   --neutral-hue: 345;
+
   --accent: light-dark(
     oklch(0.51 0.14 var(--hue)),
     oklch(0.726 0.12 var(--hue))
